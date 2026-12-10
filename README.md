@@ -12,7 +12,7 @@
 <p align="center">
   <img alt="macOS 14.2+" src="https://img.shields.io/badge/macOS-14.2%2B-000?logo=apple">
   <img alt="Swift" src="https://img.shields.io/badge/Swift-SwiftUI-F05138?logo=swift&logoColor=white">
-  <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-3B82F6">
+  <a href="LICENSE"><img alt="License" src="https://img.shields.io/github/license/CyberStudent-IC/notch-pill?color=3B82F6"></a>
   <img alt="Built with Claude Code" src="https://img.shields.io/badge/built%20with-Claude%20Code-D97757">
 </p>
 
