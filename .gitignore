@@ -1,0 +1,4 @@
+build/
+local.json
+.DS_Store
+*.swp
