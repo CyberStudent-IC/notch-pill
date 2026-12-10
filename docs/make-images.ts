@@ -1,7 +1,7 @@
 #!/usr/bin/env bun
 // Regenerates the README images from the app's own renders (needs ImageMagick 7: `brew install imagemagick`).
 //   bun build.ts && bun docs/make-images.ts
-// Output: docs/images/hero.gif (pill cycling through its looks on a menu bar) and docs/images/<look>.png.
+// Output: docs/images/hero.gif (pill cycling through its looks on a menu bar) and docs/images/looks/<look>.png.
 import { $ } from "bun";
 import { mkdtempSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -35,12 +35,12 @@ const looks = ["dictation", "transcribing", "teams", "zoom", "other", "volume", 
 async function frame(look: string, render: number, dest: string) {
   await $`magick ${bg} ${tmp}/r${render}/${look}.png -gravity north -geometry +0+0 -compose over -composite ${dest}`.quiet();
 }
-await $`mkdir -p ${out}`;
+await $`mkdir -p ${out}/looks`;
 for (const look of looks) {
   await frame(look, 0, `${tmp}/f-${look}.png`);
   // Stills: tight around the pill (plus a little menu bar each side) so they read at table width.
   const cw = 640;
-  await $`magick ${tmp}/f-${look}.png -crop ${cw}x96+${(W - cw) / 2}+0 +repage ${out}/${look}.png`.quiet();
+  await $`magick ${tmp}/f-${look}.png -crop ${cw}x96+${(W - cw) / 2}+0 +repage ${out}/looks/${look}.png`.quiet();
 }
 
 // Hero: dictation with moving bars, then transcribing, a Teams call, volume, battery, calendar, music.

@@ -26,14 +26,14 @@ When nothing is recording it stays out of the way, and borrows the same spot for
 
 | Look | When it appears |
 |---|---|
-| <img src="docs/images/dictation.png" width="320" alt="Red dot, live voice bars, timer and mic name"> | **Dictation.** Red dot, live voice bars from the same mic your recorder uses, elapsed time and the mic's name. |
-| <img src="docs/images/transcribing.png" width="320" alt="Transcribing state"> | **Transcribing.** The moment you stop, the bars settle until your text lands, then the pill tucks away. |
-| <img src="docs/images/teams.png" width="320" alt="Lavender dot for a Teams call"> | **Calls.** Teams is lavender, Zoom is blue, anything else is amber. |
-| <img src="docs/images/volume.png" width="320" alt="Volume slider"> | **Volume and brightness.** Replaces the macOS pop-up. External monitors work through BetterDisplay. |
-| <img src="docs/images/battery-low.png" width="320" alt="Low battery warning in red"> | **Battery.** AirPods, keyboard and mouse levels when they connect, and a red warning when one runs low. |
-| <img src="docs/images/calendar.png" width="320" alt="Next calendar event"> | **Next event.** Your next meeting, ten minutes before it starts. |
-| <img src="docs/images/playing.png" width="320" alt="Now playing"> | **Now playing.** The current song from Apple Music or Spotify, or the name of any other app playing sound. |
-| <img src="docs/images/upcoming.png" width="320" alt="Idle row with the next event today"> | **Idle row.** When nothing else is going on, a quiet row shows your next event today, or your connected headphones and their battery. Turn it off with `"idleRow": false`. |
+| <img src="docs/images/looks/dictation.png" width="320" alt="Red dot, live voice bars, timer and mic name"> | **Dictation.** Red dot, live voice bars from the same mic your recorder uses, elapsed time and the mic's name. |
+| <img src="docs/images/looks/transcribing.png" width="320" alt="Transcribing state"> | **Transcribing.** The moment you stop, the bars settle until your text lands, then the pill tucks away. |
+| <img src="docs/images/looks/teams.png" width="320" alt="Lavender dot for a Teams call"> | **Calls.** Teams is lavender, Zoom is blue, anything else is amber. |
+| <img src="docs/images/looks/volume.png" width="320" alt="Volume slider"> | **Volume and brightness.** Replaces the macOS pop-up. External monitors work through BetterDisplay. |
+| <img src="docs/images/looks/battery-low.png" width="320" alt="Low battery warning in red"> | **Battery.** AirPods, keyboard and mouse levels when they connect, and a red warning when one runs low. |
+| <img src="docs/images/looks/calendar.png" width="320" alt="Next calendar event"> | **Next event.** Your next meeting, ten minutes before it starts. |
+| <img src="docs/images/looks/playing.png" width="320" alt="Now playing"> | **Now playing.** The current song from Apple Music or Spotify, or the name of any other app playing sound. |
+| <img src="docs/images/looks/upcoming.png" width="320" alt="Idle row with the next event today"> | **Idle row.** When nothing else is going on, a quiet row shows your next event today, or your connected headphones and their battery. Turn it off with `"idleRow": false`. |
 
 Recording always wins. The rest show in this order: volume or brightness, battery, an event about to start, sound playing, then the idle row. The pill sits exactly at menu bar height, so it never covers anything below the bar.
 
