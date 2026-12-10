@@ -38,7 +38,9 @@ async function frame(look: string, render: number, dest: string) {
 await $`mkdir -p ${out}`;
 for (const look of looks) {
   await frame(look, 0, `${tmp}/f-${look}.png`);
-  await $`magick ${tmp}/f-${look}.png -crop ${W}x120+0+0 +repage -resize 50% ${out}/${look}.png`.quiet();
+  // Stills: tight around the pill (plus a little menu bar each side) so they read at table width.
+  const cw = 640;
+  await $`magick ${tmp}/f-${look}.png -crop ${cw}x96+${(W - cw) / 2}+0 +repage ${out}/${look}.png`.quiet();
 }
 
 // Hero: dictation with moving bars, then transcribing, a Teams call, volume, battery, calendar, music.
